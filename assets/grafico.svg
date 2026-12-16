@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="288" viewBox="0 0 720 288">
+<rect width="720" height="100%" fill="#f3ead8"/>
+<text x="24" y="36" font-family="Georgia,serif" font-size="21" fill="#2f3e2c">ARA 778 — bandeja de mudas do seed (demo, seed 42)</text>
+<text x="24" y="58" font-family="Georgia,serif" font-size="13" fill="#6b5b45">26 linhas fictícias · integridade OK · ordem: clientes → produtos → pedidos</text>
+<text x="24" y="100" font-family="monospace" font-size="14" fill="#2f3e2c">clientes (8)</text>
+<rect x="220" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M236 104 v-12 M236 94 q-9 -2 -11 -10 M236 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="258" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M274 104 v-12 M274 94 q-9 -2 -11 -10 M274 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="296" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M312 104 v-12 M312 94 q-9 -2 -11 -10 M312 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="334" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M350 104 v-12 M350 94 q-9 -2 -11 -10 M350 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="372" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M388 104 v-12 M388 94 q-9 -2 -11 -10 M388 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="410" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M426 104 v-12 M426 94 q-9 -2 -11 -10 M426 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="448" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M464 104 v-12 M464 94 q-9 -2 -11 -10 M464 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="486" y="78" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M502 104 v-12 M502 94 q-9 -2 -11 -10 M502 92 q9 -2 11 -10" stroke="#4c956c" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="24" y="164" font-family="monospace" font-size="14" fill="#2f3e2c">produtos (6)</text>
+<rect x="220" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M236 168 v-12 M236 158 q-9 -2 -11 -10 M236 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="258" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M274 168 v-12 M274 158 q-9 -2 -11 -10 M274 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="296" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M312 168 v-12 M312 158 q-9 -2 -11 -10 M312 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="334" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M350 168 v-12 M350 158 q-9 -2 -11 -10 M350 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="372" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M388 168 v-12 M388 158 q-9 -2 -11 -10 M388 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="410" y="142" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M426 168 v-12 M426 158 q-9 -2 -11 -10 M426 156 q9 -2 11 -10" stroke="#2c6e49" stroke-width="3" fill="none" stroke-linecap="round"/>
+<text x="24" y="228" font-family="monospace" font-size="14" fill="#2f3e2c">pedidos (12)</text>
+<rect x="220" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M236 232 v-12 M236 222 q-9 -2 -11 -10 M236 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="258" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M274 232 v-12 M274 222 q-9 -2 -11 -10 M274 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="296" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M312 232 v-12 M312 222 q-9 -2 -11 -10 M312 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="334" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M350 232 v-12 M350 222 q-9 -2 -11 -10 M350 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="372" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M388 232 v-12 M388 222 q-9 -2 -11 -10 M388 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="410" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M426 232 v-12 M426 222 q-9 -2 -11 -10 M426 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="448" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M464 232 v-12 M464 222 q-9 -2 -11 -10 M464 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="486" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M502 232 v-12 M502 222 q-9 -2 -11 -10 M502 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="524" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M540 232 v-12 M540 222 q-9 -2 -11 -10 M540 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="562" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M578 232 v-12 M578 222 q-9 -2 -11 -10 M578 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="600" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M616 232 v-12 M616 222 q-9 -2 -11 -10 M616 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+<rect x="638" y="206" width="32" height="32" rx="4" fill="#4a3728"/>
+<path d="M654 232 v-12 M654 222 q-9 -2 -11 -10 M654 220 q9 -2 11 -10" stroke="#74a57f" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>
